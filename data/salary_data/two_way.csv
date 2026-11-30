@@ -1,0 +1,13 @@
+season_year,season,two_way_salary,slots_per_team,active_game_limits,source,notes
+2015,2015-16,,0,N/A,Two-way contracts not created until 2017 CBA,
+2016,2016-17,,0,N/A,Two-way contracts not created until 2017 CBA,
+2017,2017-18,75000,2,45 NBA days,2017 NBA/NBPA CBA; Hoops Rumors explainers,Base G League component; NBA days paid separately.
+2018,2018-19,77250,2,45 NBA days,2017 NBA/NBPA CBA; Hoops Rumors explainers,Base salary before NBA-day prorations.
+2019,2019-20,79568,2,45 NBA days,2017 NBA/NBPA CBA; Hoops Rumors explainers,Base salary before NBA-day prorations.
+2020,2020-21,449155,2,COVID modifications / 50 games,NBA/NBPA COVID modifications; public two-way salary tables,Approx. half rookie minimum under temporary/current formula.
+2021,2021-22,462629,2,50 regular-season games,NBA/NBPA rules; public two-way salary tables,Half rookie minimum.
+2022,2022-23,508891,2,50 regular-season games,NBA/NBPA rules; public two-way salary tables,Half rookie minimum.
+2023,2023-24,559782,3,50 regular-season games; no playoffs unless converted,2023 NBA/NBPA CBA; Hoops Rumors,Third two-way slot added in 2023 CBA.
+2024,2024-25,578577,3,50 regular-season games; no playoffs unless converted,2023 NBA/NBPA CBA; Hoops Rumors,Half rookie minimum.
+2025,2025-26,636435,3,50 regular-season games; no playoffs unless converted,2023 NBA/NBPA CBA; Hoops Rumors,Half rookie minimum.
+2026,2026-27,678882,3,50 regular-season games; no playoffs unless converted,Derived from 2023 NBA/NBPA CBA two-way formula and min_salaries.csv,Forward season; exact official table to recheck.

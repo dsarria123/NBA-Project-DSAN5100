@@ -1,0 +1,13 @@
+season_year,season,rookie_minimum,ten_year_veteran_minimum,source
+2015,2015-16,525093,1499187,2011 CBA scale / public minimum tables
+2016,2016-17,543471,1551659,2011 CBA scale / public minimum tables
+2017,2017-18,815615,2328652,2017 NBA/NBPA CBA Exhibit C
+2018,2018-19,838464,2393887,2017 NBA/NBPA CBA Exhibit C adjusted by cap
+2019,2019-20,898310,2564753,2017 NBA/NBPA CBA Exhibit C adjusted by cap
+2020,2020-21,898310,2564753,COVID cap freeze; 2017 CBA scale
+2021,2021-22,925258,2641691,2017 NBA/NBPA CBA Exhibit C adjusted by cap
+2022,2022-23,1017781,2905851,2023 NBA/NBPA CBA baseline minimum scale
+2023,2023-24,1119563,3196448,2023 NBA/NBPA CBA Exhibit C adjusted by cap
+2024,2024-25,1157153,3303771,2023 NBA/NBPA CBA Exhibit C adjusted by cap
+2025,2025-26,1272870,3634153,2023 NBA/NBPA CBA Exhibit C adjusted by cap
+2026,2026-27,1357763,3876529,Derived from 2023 CBA minimum scale and 2026-27 cap ratio; exact official table to recheck
