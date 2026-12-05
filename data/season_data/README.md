@@ -283,6 +283,49 @@ Each row represents one player's statistics for a season.
 
 There are two rows for every game: one for each team. For example, if Boston plays Los Angeles, one row shows Boston's stats and the other shows Los Angeles's stats.
 
+## 7. `nba_team_postseason_results.csv`
+
+**What it contains:** Playoff series results for NBA teams that made the playoffs.
+
+- Rows: 176
+- Columns: 4
+- Seasons: 2015–16 to 2025–26
+- Source: NBA Stats API through `nba_api`
+
+| Column | What it means |
+|---|---|
+| `SEASON` | NBA season. |
+| `TEAM_ID` | Unique ID for the team. |
+| `SERIES_WON` | Number of playoff series the team won that season. |
+| `CONTENDER` | 1 if the team won at least one playoff series, otherwise 0. |
+
+**How we use it:** Identifies teams that advanced beyond the first round so we can compare their playing styles with other teams.
+
+**Important:** Includes only the 16 playoff teams per season. Teams that missed the playoffs are not included and should be assigned 0 when merging with the full team dataset.
+
+## 8. `made_playoffs.csv`
+
+**What it contains:** NBA team postseason qualification information for each season.
+
+- Rows: 480
+- Columns: 128
+- Seasons: 2010–11 to 2025–26
+- Source: NBA Stats API through `nba_api`
+
+| Column | What it means |
+|---|---|
+| `SEASON` | NBA season. |
+| `TeamID` | Unique ID for the team. |
+| `TeamName` | Full team name. |
+| `ClinchedPlayoffBirth` | Indicates whether the team clinched a playoff berth. |
+| `PlayoffSeeding` | Team's playoff seed, when available. |
+| `ClinchedPostSeason` | Indicates whether the team clinched a postseason spot. |
+| `ClinchedPlayIn` | Indicates whether the team clinched a play-in spot. |
+
+**How we use it:** Helps identify teams that qualified for the postseason and examine their playoff seeding.
+
+**Important:** This dataset does not contain playoff series outcomes. It distinguishes postseason qualification information, including play-in status, but does not tell us whether a team won a playoff series.
+
 ### Column descriptions
 
 **Game and team information**
